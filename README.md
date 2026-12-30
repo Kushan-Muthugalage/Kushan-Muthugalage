@@ -6,4 +6,4 @@ I focus on **Computer Networking & Infrastructure**, while building practical we
 
 - 🌐 **Focus:** Routing & Switching, Network Security, Linux & Network Automation
 - 💻 **Featured Project:** [ICT-JUDE-HUB-PORTAL](https://github.com) – A student learning portal with an AI assistant
-- 📫 **Reach me:** [LinkedIn](https://linkedin.com) | kushandulmika@gmail.com
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/kushan-muthugalage) | kushandulmika@gmail.com
