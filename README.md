@@ -1,6 +1,6 @@
 ### Hi, I'm Kushan Muthugalage 👋
 
-**Network Enthusiast | Tech & AI Explorer**
+**Network Enthusiast
 
 I focus on **Computer Networking & Infrastructure**, while building practical web and AI-powered solutions.
 
